@@ -16,3 +16,5 @@ run tests : pytest test_discount.py
 
 
 just for git settings
+run tests : pytest test_discount.py
+            pytest test_parking.py
