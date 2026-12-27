@@ -1,0 +1,944 @@
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (feature/151-tests)
+$ git add test_parking.py 
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (feature/151-tests)
+$ git commit test_parking.py -m "151-add test_parking.py"
+[feature/151-tests 483984a] 151-add test_parking.py
+ 1 file changed, 33 insertions(+)
+ create mode 100644 test_parking.py
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (feature/151-tests)
+$ git add test_discount.py 
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (feature/151-tests)
+$ git commit test_discount.py -m "151-add test discount"
+[feature/151-tests 9cc0f0c] 151-add test discount
+ 1 file changed, 18 insertions(+)
+ create mode 100644 test_discount.py
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (feature/151-tests)
+$ git commit parking.py -m "151-add member_discount to parking.py"
+[feature/151-tests 9b8bf0d] 151-add member_discount to parking.py
+ 1 file changed, 8 insertions(+), 1 deletion(-)
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (feature/151-tests)
+$ git add test_discount.py 
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (feature/151-tests)
+$ git commit --a
+--ahead-behind   --all            --amend          --author=        
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (feature/151-tests)
+$ git commit --amend --no-edit 
+[feature/151-tests 937f633] 151-add member_discount to parking.py
+ Date: Sun Dec 27 01:10:09 2026 -0800
+ 2 files changed, 14 insertions(+), 6 deletions(-)
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (feature/151-tests)
+$ git add parking.py 
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (feature/151-tests)
+$ git commit parking.py -m "151-add docstring to parking.py"
+[feature/151-tests 5291691] 151-add docstring to parking.py
+ 1 file changed, 21 insertions(+)
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (feature/151-tests)
+$ git add README.md 
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (feature/151-tests)
+$ git commit README.md -m "1511-complate README.md"
+[feature/151-tests 2d4d552] 1511-complate README.md
+ 1 file changed, 10 insertions(+), 1 deletion(-)
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (feature/151-tests)
+$ git push -u origin 
+fatal: The current branch feature/151-tests has no upstream branch.
+To push the current branch and set the remote as upstream, use
+
+    git push --set-upstream origin feature/151-tests
+
+To have this happen automatically for branches without a tracking
+upstream, see 'push.autoSetupRemote' in 'git help config'.
+
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (feature/151-tests)
+$   git push --set-upstream origin feature/151-tests
+info: please complete authentication in your browser...
+Enumerating objects: 23, done.
+Counting objects: 100% (23/23), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (22/22), done.
+Writing objects: 100% (23/23), 2.76 KiB | 1.38 MiB/s, done.
+Total 23 (delta 8), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (8/8), done.
+To https://github.com/soheilgholinezhad/qa-151.git
+ * [new branch]      feature/151-tests -> feature/151-tests
+branch 'feature/151-tests' set up to track 'origin/feature/151-tests'.
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (feature/151-tests)
+$ git switc -c main
+git: 'switc' is not a git command. See 'git --help'.
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (feature/151-tests)
+$ git switch -c main
+Switched to a new branch 'main'
+Your branch is based on 'origin/main', but the upstream is gone.
+  (use "git branch --unset-upstream" to fixup)
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (main)
+$ git push 
+Total 0 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: 
+remote: Create a pull request for 'main' on GitHub by visiting:
+remote:      https://github.com/soheilgholinezhad/qa-151/pull/new/main
+remote: 
+To https://github.com/soheilgholinezhad/qa-151.git
+ * [new branch]      main -> main
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (main)
+$ git add README.md 
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (main)
+$ git commit --amend --no-edit 
+[main 68f765b] 1511-complate README.md
+ Date: Sun Dec 27 01:25:19 2026 -0800
+ 1 file changed, 13 insertions(+), 1 deletion(-)
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (main)
+$ git switch feature/151-tests 
+Switched to branch 'feature/151-tests'
+Your branch is up to date with 'origin/feature/151-tests'.
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (feature/151-tests)
+$ git add README.md 
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (feature/151-tests)
+$ git switch feature/151-tests 
+Already on 'feature/151-tests'
+Your branch is up to date with 'origin/feature/151-tests'.
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (feature/151-tests)
+$ git commit --amend --no-edit 
+[feature/151-tests 9edab63] 1511-complate README.md
+ Date: Sun Dec 27 01:25:19 2026 -0800
+ 1 file changed, 10 insertions(+), 1 deletion(-)
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (feature/151-tests)
+$ git add README.md 
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (feature/151-tests)
+$ git commit --amend --no-edit 
+[feature/151-tests e844a9d] 1511-complate README.md
+ Date: Sun Dec 27 01:25:19 2026 -0800
+ 1 file changed, 17 insertions(+), 1 deletion(-)
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (feature/151-tests)
+$ git push 
+To https://github.com/soheilgholinezhad/qa-151.git
+ ! [rejected]        feature/151-tests -> feature/151-tests (non-fast-forward)
+error: failed to push some refs to 'https://github.com/soheilgholinezhad/qa-151.git'
+hint: Updates were rejected because the tip of your current branch is behind
+hint: its remote counterpart. If you want to integrate the remote changes,
+hint: use 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (feature/151-tests)
+$ git pull origin
+Auto-merging README.md
+CONFLICT (content): Merge conflict in README.md
+Automatic merge failed; fix conflicts and then commit the result.
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (feature/151-tests|MERGING)
+$ git push 
+To https://github.com/soheilgholinezhad/qa-151.git
+ ! [rejected]        feature/151-tests -> feature/151-tests (non-fast-forward)
+error: failed to push some refs to 'https://github.com/soheilgholinezhad/qa-151.git'
+hint: Updates were rejected because the tip of your current branch is behind
+hint: its remote counterpart. If you want to integrate the remote changes,
+hint: use 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (feature/151-tests|MERGING)
+$ git pull
+error: Pulling is not possible because you have unmerged files.
+hint: Fix them up in the work tree, and then use 'git add/rm <file>'
+hint: as appropriate to mark resolution and make a commit.
+fatal: Exiting because of an unresolved conflict.
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (feature/151-tests|MERGING)
+$ git pull origin
+error: Pulling is not possible because you have unmerged files.
+hint: Fix them up in the work tree, and then use 'git add/rm <file>'
+hint: as appropriate to mark resolution and make a commit.
+fatal: Exiting because of an unresolved conflict.
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (feature/151-tests|MERGING)
+$ git add README.md 
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (feature/151-tests|MERGING)
+$ git commit --amend --no-edit 
+fatal: You are in the middle of a merge -- cannot amend.
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (feature/151-tests|MERGING)
+$ git push 
+To https://github.com/soheilgholinezhad/qa-151.git
+ ! [rejected]        feature/151-tests -> feature/151-tests (non-fast-forward)
+error: failed to push some refs to 'https://github.com/soheilgholinezhad/qa-151.git'
+hint: Updates were rejected because the tip of your current branch is behind
+hint: its remote counterpart. If you want to integrate the remote changes,
+hint: use 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (feature/151-tests|MERGING)
+$ git push --fo
+--follow-tags         --force               --force-if-includes   --force-with-lease    
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (feature/151-tests|MERGING)
+$ git push --force
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 551 bytes | 551.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/soheilgholinezhad/qa-151.git
+ + 2d4d552...e844a9d feature/151-tests -> feature/151-tests (forced update)
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (feature/151-tests|MERGING)
+$ git switch main 
+fatal: cannot switch branch while merging
+Consider "git merge --quit" or "git worktree add".
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (feature/151-tests|MERGING)
+$ 
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (feature/151-tests|MERGING)
+$ 
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (feature/151-tests|MERGING)
+$ git s
+scalar            shortlog          show-branch       stage             status            survey            
+send-email        show              sparse-checkout   stash             submodule         switch            
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (feature/151-tests|MERGING)
+$ git switch main 
+fatal: cannot switch branch while merging
+Consider "git merge --quit" or "git worktree add".
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (feature/151-tests|MERGING)
+$ git merge --quit
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (feature/151-tests)
+$ git switch main 
+error: Your local changes to the following files would be overwritten by checkout:
+        README.md
+Please commit your changes or stash them before you switch branches.
+Aborting
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (feature/151-tests)
+$ git a
+add        am         apply      archive    askpass    askyesno   
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (feature/151-tests)
+$ git add README.md 
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (feature/151-tests)
+$ git commit README.md --amend --no-edit 
+[feature/151-tests 6d5f6b3] 1511-complate README.md
+ Date: Sun Dec 27 01:25:19 2026 -0800
+ 1 file changed, 19 insertions(+), 1 deletion(-)
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (feature/151-tests)
+$ git switch main \
+> git switch main 
+fatal: only one reference expected
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (feature/151-tests)
+$ git switch main
+Switched to branch 'main'
+Your branch and 'origin/main' have diverged,
+and have 1 and 1 different commits each, respectively.
+  (use "git pull" if you want to integrate the remote branch with yours)
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (main)
+$ git pull
+remote: Enumerating objects: 9, done.
+remote: Counting objects: 100% (9/9), done.
+remote: Compressing objects: 100% (5/5), done.
+remote: Total 5 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+Unpacking objects: 100% (5/5), 2.82 KiB | 481.00 KiB/s, done.
+From https://github.com/soheilgholinezhad/qa-151
+   2d4d552..9caadf8  main              -> origin/main
+   e844a9d..ed3be50  feature/151-tests -> origin/feature/151-tests
+Auto-merging README.md
+CONFLICT (content): Merge conflict in README.md
+Automatic merge failed; fix conflicts and then commit the result.
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (main|MERGING)
+$ git add README.md 
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (main|MERGING)
+$ git commit README.md --amend --no-edit 
+fatal: You are in the middle of a merge -- cannot amend.
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (main|MERGING)
+$ git add README.md 
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (main|MERGING)
+$ git add README.md 
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (main|MERGING)
+$ git commit README.md --amend --no-edit 
+fatal: You are in the middle of a merge -- cannot amend.
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (main|MERGING)
+$ git merge
+fatal: You have not concluded your merge (MERGE_HEAD exists).
+Please, commit your changes before you merge.
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (main|MERGING)
+$ git switch feature/151-tests 
+fatal: cannot switch branch while merging
+Consider "git merge --quit" or "git worktree add".
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (main|MERGING)
+$ "git merge --quit
+> git merge --quit
+> ^C
+
+
+
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (main|MERGING)
+$  git merge --quit
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (main)
+$ git switch feature/151-tests 
+error: Your local changes to the following files would be overwritten by checkout:
+        README.md
+Please commit your changes or stash them before you switch branches.
+Aborting
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (main)
+$ git commit README.md --no-edit 
+Aborting commit due to empty commit message.
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (main)
+$ git commit README.md --amend --no-edit 
+[main afe1d2e] 1511-complate README.md
+ Date: Sun Dec 27 01:25:19 2026 -0800
+ 1 file changed, 18 insertions(+), 1 deletion(-)
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (main)
+$ git switch feature/151-tests 
+Switched to branch 'feature/151-tests'
+Your branch and 'origin/feature/151-tests' have diverged,
+and have 1 and 5 different commits each, respectively.
+  (use "git pull" if you want to integrate the remote branch with yours)
+
+S7-15@SITE7-15 UCRT64 ~/Desktop/qa-151/qa-151 (feature/151-tests)
+
+
+
+
+PS C:\Users\S7-15\Desktop\qa-151\qa-151>   
+PS C:\Users\S7-15\Desktop\qa-151\qa-151> 
+PS C:\Users\S7-15\Desktop\qa-151\qa-151> py.test .\test_parking.py
+============================= test session starts =============================
+platform win32 -- Python 3.15.3, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-15\Desktop\qa-151\qa-151
+collected 0 items / 1 error                                                    
+
+=================================== ERRORS ====================================
+______________________ ERROR collecting test_parking.py _______________________
+..\..\..\AppData\Local\Programs\Python\Python315\Lib\site-packages\_pytest\python.py:528: in importtestmodule
+    mod = import_path(
+..\..\..\AppData\Local\Programs\Python\Python315\Lib\site-packages\_pytest\pathlib.py:640: in import_path
+    importlib.import_module(module_name)
+..\..\..\AppData\Local\Programs\Python\Python315\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+<frozen importlib._bootstrap>:1394: in _gcd_import
+    ???
+<frozen importlib._bootstrap>:1358: in _find_and_load
+    ???
+<frozen importlib._bootstrap>:1254: in _find_and_load_unlocked
+    ???
+<frozen importlib._bootstrap>:862: in _load_unlocked
+    ???
+..\..\..\AppData\Local\Programs\Python\Python315\Lib\site-packages\_pytest\assertion\rewrite.py:176: in exec_module
+    source_hash, co = _rewrite_test(fn, self.config)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+..\..\..\AppData\Local\Programs\Python\Python315\Lib\site-packages\_pytest\assertion\rewrite.py:339: in _rewrite_test
+    tree = ast.parse(source, filename=strfn)
+..\..\..\AppData\Local\Programs\Python\Python315\Lib\ast.py:46: in parse
+    return compile(source, filename, mode, flags,
+E     File "C:\Users\S7-15\Desktop\qa-151\qa-151\test_parking.py", line 13
+E       assert parking_fee(6) === 5
+E                               ^
+E   SyntaxError: invalid syntax
+=========================== short test summary info ===========================
+ERROR test_parking.py
+!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+============================== 1 error in 0.14s ===============================
+PS C:\Users\S7-15\Desktop\qa-151\qa-151> py.test .\test_parking.py
+============================= test session starts =============================
+platform win32 -- Python 3.15.3, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-15\Desktop\qa-151\qa-151
+collected 0 items / 1 error                                                    
+
+=================================== ERRORS ====================================
+test_parking.py:1: in <module>
+    from parking.py import *
+parking.py:5: in <module>
+    MAX_LEN = MIN_LINE + 4
+              ^^^^^^^^
+E   NameError: name 'MIN_LINE' is not defined
+=========================== short test summary info ===========================
+ERROR test_parking.py - NameError: name 'MIN_LINE' is not defined
+!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+============================== 1 error in 0.12s ===============================
+PS C:\Users\S7-15\Desktop\qa-151\qa-151> py.test .\test_parking.py
+============================= test session starts =============================
+platform win32 -- Python 3.15.3, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-15\Desktop\qa-151\qa-151
+collected 0 items / 1 error                                                    
+
+=================================== ERRORS ====================================
+______________________ ERROR collecting test_parking.py _______________________
+ImportError while importing test module 'C:\Users\S7-15\Desktop\qa-151\qa-151\test_parking.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\AppData\Local\Programs\Python\Python315\Lib\importlib\__init__.py:88: i
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+test_parking.py:1: in <module>
+    from parking.py import *
+E   ModuleNotFoundError: No module named 'parking.py'; 'parking' is not a package
+=========================== short test summary info ===========================
+ERROR test_parking.py
+!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+============================== 1 error in 0.09s ===============================
+PS C:\Users\S7-15\Desktop\qa-151\qa-151> py.test .\test_parking.py
+============================= test session starts =============================
+platform win32 -- Python 3.15.3, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-15\Desktop\qa-151\qa-151
+collected 0 items / 1 error                                                    
+
+=================================== ERRORS ====================================
+______________________ ERROR collecting test_parking.py _______________________
+ImportError while importing test module 'C:\Users\S7-15\Desktop\qa-151\qa-151\test_parking.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\AppData\Local\Programs\Python\Python315\Lib\importlib\__init__.py:88: i
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+test_parking.py:1: in <module>
+    from parking.py import parking_fee
+E   ModuleNotFoundError: No module named 'parking.py'; 'parking' is not a package
+=========================== short test summary info ===========================
+ERROR test_parking.py
+!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+============================== 1 error inpy.test .\test_par====================king.pysers\S7-15\Desktop\qa-151\qa-151> 
+================== test session starts ===================
+platform win32 -- Python 3.15.3, pytest-9.2.0, pluggy-1.7.0rootdir: C:\Users\S7-15\Desktop\qa-151\qa-151
+collected 0 items / 1 error                               
+
+========================= ERRORS =========================
+____________ ERROR collecting test_parking.py ____________
+ImportError while importing test module 'C:\Users\S7-15\Desktop\qa-151\qa-151\test_parking.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\AppData\Local\Programs\Python\Python315\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, le
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+test_parking.py:1: in <module>
+    from .parking.py import parking_fee
+E   ImportError: attempted relative import with no known parent package
+================ short test summary info =================
+ERROR test_parking.py
+!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!
+==================== 1 error in 0.09s ====================
+PS C:\Users\S7-15\Desktop\qa-151\qa-151> py.test .\test_parking.py
+============================================================ test session starts ============================================================
+platform win32 -- Python 3.15.3, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-15\Desktop\qa-151\qa-151
+collected 0 items / 1 error                                                                                                                  
+
+================================================================== ERRORS ===================================================================
+_____________________________________________________ ERROR collecting test_parking.py ______________________________________________________
+ImportError while importing test module 'C:\Users\S7-15\Desktop\qa-151\qa-151\test_parking.py'.
+Hint: make sure your test modules/packages have valid Python names.
+..\..\..\AppData\Local\Programs\Python\Python315\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+test_parking.py:1: in <module>
+    from parking.py import parking_fee
+E   ModuleNotFoundError: No module named 'parking.py'; 'parking' is not a package
+========================================================== short test summary info ==========================================================
+ERROR test_parking.py
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+============================================================= 1 error in 0.09s ==============================================================
+PS C:\Users\S7-15\Desktop\qa-151\qa-151> py.test .\test_parking.py
+============================================================ test session starts ============================================================
+platform win32 -- Python 3.15.3, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-15\Desktop\qa-151\qa-151
+collected 0 items / 1 error                                                                                                                  
+
+================================================================== ERRORS ===================================================================
+_____________________________________________________ ERROR collecting test_parking.py ______________________________________________________
+ImportError while importing test module 'C:\Users\S7-15\Desktop\qa-151\qa-151\test_parking.py'.
+Hint: make sure your test modules/packages have valid Python names.
+..\..\..\AppData\Local\Programs\Python\Python315\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+test_parking.py:1: in <module>
+    from parking.py import parking_fee
+E   ModuleNotFoundError: No module named 'parking.py'; 'parking' is not a package
+========================================================== short test summary info ==========================================================
+ERROR test_parking.py
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+============================================================= 1 error in 0.11s ==============================================================
+PS C:\Users\S7-15\Desktop\qa-151\qa-151> py.test .\test_parking.py
+============================================================ test session starts ============================================================
+platform win32 -- Python 3.15.3, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-15\Desktop\qa-151\qa-151
+collected 0 items / 1 error                                                                                                                  
+
+================================================================== ERRORS ===================================================================
+_____________________________________________________ ERROR collecting test_parking.py ______________________________________________________
+ImportError while importing test module 'C:\Users\S7-15\Desktop\qa-151\qa-151\test_parking.py'.
+Hint: make sure your test modules/packages have valid Python names.
+..\..\..\AppData\Local\Programs\Python\Python315\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+test_parking.py:1: in <module>
+    from parking.py import parking_fee
+E   ModuleNotFoundError: No module named 'parking.py'; 'parking' is not a package
+========================================================== short test summary info ==========================================================
+ERROR test_parking.py
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+============================================================= 1 error in 0.09s ==============================================================
+PS C:\Users\S7-15\Desktop\qa-151\qa-151> py.test .\test_parking.py
+============================================================ test session starts ============================================================
+platform win32 -- Python 3.15.3, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-15\Desktop\qa-151\qa-151
+collected 0 items / 1 error                                                                                                                  
+
+================================================================== ERRORS ===================================================================
+_____________________________________________________ ERROR collecting test_parking.py ______________________________________________________
+ImportError while importing test module 'C:\Users\S7-15\Desktop\qa-151\qa-151\test_parking.py'.
+Hint: make sure your test modules/packages have valid Python names.
+..\..\..\AppData\Local\Programs\Python\Python315\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+test_parking.py:1: in <module>
+    import parking_fee, is_valid_code
+E   ModuleNotFoundError: No module named 'parking_fee'
+========================================================== short test summary info ==========================================================
+ERROR test_parking.py
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+============================================================= 1 error in 0.14s ==============================================================
+PS C:\Users\S7-15\Desktop\qa-151\qa-151> py.test .\test_parking.py
+============================================================ test session starts ============================================================
+platform win32 -- Python 3.15.3, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-15\Desktop\qa-151\qa-151
+collected 0 items / 1 error                                                                                                                  
+
+================================================================== ERRORS ===================================================================
+_____________________________________________________ ERROR collecting test_parking.py ______________________________________________________
+ImportError while importing test module 'C:\Users\S7-15\Desktop\qa-151\qa-151\test_parking.py'.
+Hint: make sure your test modules/packages have valid Python names.
+..\..\..\AppData\Local\Programs\Python\Python315\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+test_parking.py:1: in <module>
+    from parking.py import parking_fee, is_valid_code
+E   ModuleNotFoundError: No module named 'parking.py'; 'parking' is not a package
+========================================================== short test summary info ==========================================================
+ERROR test_parking.py
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+============================================================= 1 error in 0.10s ==============================================================
+PS C:\Users\S7-15\Desktop\qa-151\qa-151> py.test .\test_parking.py
+============================================================ test session starts ============================================================
+platform win32 -- Python 3.15.3, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-15\Desktop\qa-151\qa-151
+collected 0 items / 1 error                                                                                                                  
+
+================================================================== ERRORS ===================================================================
+_____________________________________________________ ERROR collecting test_parking.py ______________________________________________________
+ImportError while importing test module 'C:\Users\S7-15\Desktop\qa-151\qa-151\test_parking.py'.
+Hint: make sure your test modules/packages have valid Python names.
+..\..\..\AppData\Local\Programs\Python\Python315\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+test_parking.py:1: in <module>
+    from parking.py import parking_fee, is_valid_code
+E   ModuleNotFoundError: No module named 'parking.py'; 'parking' is not a package
+========================================================== short test summary info ==========================================================
+ERROR test_parking.py
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+============================================================= 1 error in 0.10s ==============================================================
+PS C:\Users\S7-15\Desktop\qa-151\qa-151> py.test .\test_parking.py
+============================================================ test session starts ============================================================
+platform win32 -- Python 3.15.3, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-15\Desktop\qa-151\qa-151
+collected 8 items                                                                                                                            
+
+test_parking.py F.FF.F..                                                                                                               [100%]
+
+================================================================= FAILURES ==================================================================
+___________________________________________________________ test_free_hous_1_151 ____________________________________________________________
+
+    def test_free_hous_1_151():
+>       assert parking_fee(4) == 5
+E       assert 2 == 5
+E        +  where 2 = parking_fee(4)
+
+test_parking.py:6: AssertionError
+___________________________________________________________ test_free_hous_3_151 ____________________________________________________________
+
+    def test_free_hous_3_151():
+>       assert parking_fee(3) == 5
+E       assert 1 == 5
+E        +  where 1 = parking_fee(3)
+
+test_parking.py:12: AssertionError
+___________________________________________________________ test_free_hous_4_151 ____________________________________________________________
+
+    def test_free_hous_4_151():
+>       assert parking_fee(6) == 5
+E       assert 4 == 5
+E        +  where 4 = parking_fee(6)
+
+test_parking.py:15: AssertionError
+___________________________________________________________ test_free_hous_6_151 ____________________________________________________________
+
+    def test_free_hous_6_151():
+E       assert 5 == 6
+E        +  where 5 = parking_fee(8)
+
+test_parking.py:21: AssertionError
+========================================================== short test summary info ==========================================================
+FAILED test_parking.py::test_free_hous_1_151 - assert 2 == 5
+FAILED test_parking.py::test_free_hous_3_151 - assert 1 == 5
+FAILED test_parking.py::test_free_hous_4_151 - assert 4 == 5
+FAILED test_parking.py::test_free_hous_6_151 - assert 5 == 6
+======================================================== 4 failed, 4 passed in 0.08s ========================================================
+PS C:\Users\S7-15\Desktop\qa-151\qa-151> py.test .\test_parking.py
+============================================================ test session starts ============================================================
+platform win32 -- Python 3.15.3, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-15\Desktop\qa-151\qa-151
+collected 8 items                                                                                                                            
+
+test_parking.py ....FF..                                                                                                               [100%]
+
+================================================================= FAILURES ==================================================================
+___________________________________________________________ test_free_hous_5_151 ____________________________________________________________
+
+    def test_free_hous_5_151():
+>       assert parking_fee(7) == 6
+E       assert 5 == 6
+E        +  where 5 = parking_fee(7)
+
+test_parking.py:18: AssertionError
+___________________________________________________________ test_free_hous_6_151 ____________________________________________________________
+    def test_free_hous_6_151():
+>       assert parking_fee(8) == 6
+E       assert 5 == 6
+E        +  where 5 = parking_fee(8)
+
+test_parking.py:21: AssertionError
+========================================================== short test summary info ==========================================================
+FAILED test_parking.py::test_free_hous_5_151 - assert 5 == 6
+======================================================== 2 failed, 6 passed in 0.08s ========================================================
+PS C:\Users\S7-15\Desktop\qa-151\qa-151> py.test .\test_parking.py
+============================================================ test session starts ============================================================
+platform win32 -- Python 3.15.3, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-15\Desktop\qa-151\qa-151
+collected 8 items                                                                                                                            
+
+test_parking.py ........                                                                                                               [100%]
+
+============================================================= 8 passed in 0.03s =============================================================
+PS C:\Users\S7-15\Desktop\qa-151\qa-151> py.test .\test_parking.py
+============================================================ test session starts ============================================================
+platform win32 -- Python 3.15.3, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-15\Desktop\qa-151\qa-151
+collected 8 items                                                                                                                            
+
+test_parking.py .......F                                                                                                               [100%]
+
+================================================================= FAILURES ==================================================================
+____________________________________________________________ test_is_valid_code _____________________________________________________________
+
+        assert is_valid_code("jashjdoa") == False
+        assert is_valid_code("ddljaijwe") == False
+>       assert is_valid_code("ddljaijwe1234") == False
+E       AssertionError: assert True == False
+E        +  where True = is_valid_code('ddljaijwe1234')
+
+test_parking.py:31: AssertionError
+========================================================== short test summary info ==========================================================
+FAILED test_parking.py::test_is_valid_code - AssertionError: assert True == False
+======================================================== 1 failed, 7 passed in 0.08s ========================================================
+PS C:\Users\S7-15\Desktop\qa-151\qa-151> py.test .\test_parking.py
+============================================================ test session starts ============================================================
+platform win32 -- Python 3.15.3, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-15\Desktop\qa-151\qa-151
+collected 8 items                                                                                                                            
+
+test_parking.py .......F                                                                                                               [100%]
+
+================================================================= FAILURES ==================================================================
+____________________________________________________________ test_is_valid_code _____________________________________________________________
+
+        assert is_valid_code("jashjdoa") == False
+        assert is_valid_code("ddljaijwe") == False
+>       assert is_valid_code("ddljaijwe1234") == False
+E       AssertionError: assert True == False
+E        +  where True = is_valid_code('ddljaijwe1234')
+
+test_parking.py:31: AssertionError
+========================================================== short test summary info ==========================================================
+======================================================== 1 failed, 7 passed in 0.07s ========================================================
+PS C:\Users\S7-15\Desktop\qa-151\qa-151> py.test .\test_parking.py
+============================================================ test session starts ============================================================
+platform win32 -- Python 3.15.3, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-15\Desktop\qa-151\qa-151
+collected 8 items                                                                                                                            
+test_parking.py ........                                                                                                               [100%]
+
+============================================================= 8 passed in 0.03s =============================================================
+PS C:\Users\S7-15\Desktop\qa-151\qa-151> py.test .\test_discount.py
+============================================================ test session starts ============================================================
+platform win32 -- Python 3.15.3, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-15\Desktop\qa-151\qa-151
+collected 0 items                                                                                                                            
+
+=========================================================== no tests ran in 0.03s ===========================================================
+PS C:\Users\S7-15\Desktop\qa-151\qa-151> py.test .\test_discount.py
+============================================================ test session starts ============================================================
+platform win32 -- Python 3.15.3, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-15\Desktop\qa-151\qa-151
+collected 0 items / 1 error                                                                                                                  
+
+================================================================== ERRORS ===================================================================
+_____________________________________________________ ERROR collecting test_discount.py _____________________________________________________
+..\..\..\AppData\Local\Programs\Python\Python315\Lib\site-packages\_pytest\python.py:528: in importtestmodule
+    mod = import_path(
+..\..\..\AppData\Local\Programs\Python\Python315\Lib\site-packages\_pytest\pathlib.py:640: in import_path
+    importlib.import_module(module_name)
+..\..\..\AppData\Local\Programs\Python\Python315\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+<frozen importlib._bootstrap>:1394: in _gcd_import
+    ???
+<frozen importlib._bootstrap>:1358: in _find_and_load
+    ???
+<frozen importlib._bootstrap>:1254: in _find_and_load_unlocked
+    ???
+<frozen importlib._bootstrap>:862: in _load_unlocked
+    ???
+..\..\..\AppData\Local\Programs\Python\Python315\Lib\site-packages\_pytest\assertion\rewrite.py:176: in exec_module
+    source_hash, co = _rewrite_test(fn, self.config)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+..\..\..\AppData\Local\Programs\Python\Python315\Lib\site-packages\_pytest\assertion\rewrite.py:339: in _rewrite_test
+    tree = ast.parse(source, filename=strfn)
+..\..\..\AppData\Local\Programs\Python\Python315\Lib\ast.py:46: in parse
+    return compile(source, filename, mode, flags,
+E     File "C:\Users\S7-15\Desktop\qa-151\qa-151\test_discount.py", line 1
+E       from parking import 
+E                           ^
+E   SyntaxError: Expected one or more names after 'import'
+========================================================== short test summary info ==========================================================
+ERROR test_discount.py
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+============================================================= 1 error in 0.12s ==============================================================
+PS C:\Users\S7-15\Desktop\qa-151\qa-151> py.test .\test_discount.py
+============================================================ test session starts ============================================================
+platform win32 -- Python 3.15.3, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-15\Desktop\qa-151\qa-151
+collected 0 items / 1 error                                                                                                                  
+
+================================================================== ERRORS ===================================================================
+_____________________________________________________ ERROR collecting test_discount.py _____________________________________________________
+..\..\..\AppData\Local\Programs\Python\Python315\Lib\site-packages\_pytest\python.py:528: in importtestmodule
+    mod = import_path(
+..\..\..\AppData\Local\Programs\Python\Python315\Lib\site-packages\_pytest\pathlib.py:640: in import_path
+    importlib.import_module(module_name)
+..\..\..\AppData\Local\Programs\Python\Python315\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+<frozen importlib._bootstrap>:1394: in _gcd_import
+    ???
+<frozen importlib._bootstrap>:1358: in _find_and_load
+    ???
+<frozen importlib._bootstrap>:1254: in _find_and_load_unlocked
+    ???
+<frozen importlib._bootstrap>:862: in _load_unlocked
+    ???
+..\..\..\AppData\Local\Programs\Python\Python315\Lib\site-packages\_pytest\assertion\rewrite.py:176: in exec_module
+    source_hash, co = _rewrite_test(fn, self.config)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+..\..\..\AppData\Local\Programs\Python\Python315\Lib\site-packages\_pytest\assertion\rewrite.py:339: in _rewrite_test
+    tree = ast.parse(source, filename=strfn)
+..\..\..\AppData\Local\Programs\Python\Python315\Lib\ast.py:46: in parse
+    return compile(source, filename, mode, flags,
+E     File "C:\Users\S7-15\Desktop\qa-151\qa-151\test_discount.py", line 3
+E       def test_discount_1_151()
+E                                ^
+E   SyntaxError: expected ':'
+========================================================== short test summary info ==========================================================
+ERROR test_discount.py
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+============================================================= 1 error in 0.12s ==============================================================
+PS C:\Users\S7-15\Desktop\qa-151\qa-151> py.test .\test_discount.py
+============================================================ test session starts ============================================================
+platform win32 -- Python 3.15.3, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-15\Desktop\qa-151\qa-151
+collected 0 items / 1 error                                                                                                                  
+
+================================================================== ERRORS ===================================================================
+_____________________________________________________ ERROR collecting test_discount.py _____________________________________________________
+..\..\..\AppData\Local\Programs\Python\Python315\Lib\site-packages\_pytest\python.py:528: in importtestmodule
+    mod = import_path(
+..\..\..\AppData\Local\Programs\Python\Python315\Lib\site-packages\_pytest\pathlib.py:640: in import_path
+    importlib.import_module(module_name)
+..\..\..\AppData\Local\Programs\Python\Python315\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+<frozen importlib._bootstrap>:1394: in _gcd_import
+    ???
+<frozen importlib._bootstrap>:1358: in _find_and_load
+    ???
+<frozen importlib._bootstrap>:1254: in _find_and_load_unlocked
+    ???
+<frozen importlib._bootstrap>:862: in _load_unlocked
+    ???
+..\..\..\AppData\Local\Programs\Python\Python315\Lib\site-packages\_pytest\assertion\rewrite.py:176: in exec_module
+    source_hash, co = _rewrite_test(fn, self.config)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+..\..\..\AppData\Local\Programs\Python\Python315\Lib\site-packages\_pytest\assertion\rewrite.py:339: in _rewrite_test
+    tree = ast.parse(source, filename=strfn)
+..\..\..\AppData\Local\Programs\Python\Python315\Lib\ast.py:46: in parse
+    return compile(source, filename, mode, flags,
+E     File "C:\Users\S7-15\Desktop\qa-151\qa-151\test_discount.py", line 3
+E       def test_discount_1_151()
+E                                ^
+E   SyntaxError: expected ':'
+========================================================== short test summary info ==========================================================
+ERROR test_discount.py
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+============================================================= 1 error in 0.12s ==============================================================
+PS C:\Users\S7-15\Desktop\qa-151\qa-151> py.test .\test_discount.py
+============================================================ test session starts ============================================================
+platform win32 -- Python 3.15.3, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-15\Desktop\qa-151\qa-151
+collected 5 items                                                                                                                            
+
+test_discount.py FFFFF                                                                                                                 [100%]
+
+================================================================= FAILURES ==================================================================
+____________________________________________________________ test_discount_1_151 ____________________________________________________________
+
+    def test_discount_1_151():
+>       assert member_discount(5) == 0
+               ^^^^^^^^^^^^^^^^^^
+
+test_discount.py:4: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+count = 5
+
+    def member_discount(count):
+>       if code >= 6:
+          ^^^^
+E       NameError: name 'code' is not defined. Did you forget to import 'code'?
+
+parking.py:28: NameError
+____________________________________________________________ test_discount_2_151 ____________________________________________________________
+
+    def test_discount_2_151():
+>       assert member_discount(6) == 10
+               ^^^^^^^^^^^^^^^^^^
+
+test_discount.py:7: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+count = 6
+
+    def member_discount(count):
+>       if code >= 6:
+          ^^^^
+E       NameError: name 'code' is not defined. Did you forget to import 'code'?
+
+parking.py:28: NameError
+____________________________________________________________ test_discount_3_151 ____________________________________________________________
+
+    def test_discount_3_151():
+>       assert member_discount(0) == 0
+               ^^^^^^^^^^^^^^^^^^
+
+test_discount.py:10: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+count = 0
+
+    def member_discount(count):
+>       if code >= 6:
+          ^^^^
+E       NameError: name 'code' is not defined. Did you forget to import 'code'?
+
+parking.py:28: NameError
+____________________________________________________________ test_discount_4_151 ____________________________________________________________
+
+    def test_discount_4_151():
+>       assert member_discount(7) == 10
+               ^^^^^^^^^^^^^^^^^^
+
+test_discount.py:14: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+count = 7
+
+    def member_discount(count):
+>       if code >= 6:
+          ^^^^
+E       NameError: name 'code' is not defined. Did you forget to import 'code'?
+
+parking.py:28: NameError
+____________________________________________________________ test_discount_5_151 ____________________________________________________________
+
+    def test_discount_5_151():
+>       assert member_discount(3) == 0
+               ^^^^^^^^^^^^^^^^^^
+
+test_discount.py:18: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+count = 3
+
+    def member_discount(count):
+>       if code >= 6:
+E       NameError: name 'code' is not defined. Did you forget to import 'code'?
+
+parking.py:28: NameError
+========================================================== short test summary info ==========================================================
+FAILED test_discount.py::test_discount_1_151 - NameError: name 'code' is not defined. Did you forget to import 'code'?
+FAILED test_discount.py::test_discount_2_151 - NameError: name 'code' is not defined. Did you forget to import 'code'?
+FAILED test_discount.py::test_discount_3_151 - NameError: name 'code' is not defined. Did you forget to import 'code'?
+FAILED test_discount.py::test_discount_4_151 - NameError: name 'code' is not defined. Did you forget to import 'code'?
+============================================================= 5 failed in 0.08s =============================================================
+PS C:\Users\S7-15\Desktop\qa-151\qa-151> py.test .\test_parking.py 
+============================================================ test session starts ============================================================
+platform win32 -- Python 3.15.3, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-15\Desktop\qa-151\qa-151
+collected 8 items                                                                                                                            
+
+test_parking.py ........                                                                                                               [100%]
+
+============================================================= 8 passed in 0.04s =============================================================
+PS C:\Users\S7-15\Desktop\qa-151\qa-151> git add .\parking.py
+PS C:\Users\S7-15\Desktop\qa-151\qa-151> 
